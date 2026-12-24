@@ -1,0 +1,37 @@
+{
+  "name": "lit-plandalf",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Plandalf",
+  "license": "MIT",
+  "description": "Light DOM Plandalf Checkout and Deadline timer elements for Lit",
+  "keywords": [
+    "lit",
+    "web-components",
+    "custom-elements",
+    "plandalf",
+    "checkout"
+  ],
+  "repository": "https://github.com/plandalf/lit-plandalf",
+  "exports": {
+    ".": "./src/index.js",
+    "./options": "./src/options.js"
+  },
+  "files": [
+    "src",
+    "logo.png",
+    "CHANGELOG.md",
+    "plandalf-elements.js"
+  ],
+  "dependencies": {
+    "lit": "^3.3.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "jsdom": "^26"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "build": "node bundle.mjs"
+  }
+}
